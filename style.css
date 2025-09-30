@@ -1,0 +1,291 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0d1431 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+body {
+  background: linear-gradient(270deg, #936a66, #6b5b95, #36116a);
+  background-size: 150% 150%;
+  height: 100vh; /* يغطي الشاشة كلها */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-pan-left {
+  -webkit-animation: bg-pan-left 8s both infinite linear;
+  animation: bg-pan-left 8s both infinite linear;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-box {
+  background: rgba(74, 48, 160, 0.036);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(255, 255, 255, 0.341);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px #00000058;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+ 
+}
+.login-header h2 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+
+  overflow: hidden;
+  border-right: 2px solid #ffffff;
+  white-space: nowrap;
+  display: inline-block;
+
+  /* الانيميشن */
+  animation: typing 3s steps(20, end) forwards, blink .2s step-end infinite;
+}
+
+/* يحدد الطول النهائي */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 39% }  /* ياخد كل عرض النص */
+}
+
+@keyframes blink {
+  from, to { border-color: transparent }
+  50% { border-color: #8843d2 }
+}
+
+.login-header h3 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.login-header p {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-field i {
+  position: absolute;
+  left: 15px;
+  color: #e1daecd7;
+  z-index: 1;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 15px 15px 15px 45px;
+  border: 2px solid #ffffff00;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: #ffffff16;
+  box-shadow: 0 8px 25px #1c0d3058;
+}
+
+.input-field input:focus {
+  outline: none;
+  border-color: #ffffff;
+  background: #a99d9d62;
+  box-shadow: 0 8px 25px #ff000058;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 15px;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.toggle-password:hover {
+  color: #9d9d9d;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.remember-me input {
+  margin-right: 8px;
+}
+
+.forgot-password {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+  color: #b03bd3;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #21294d 0%, #764ba2 100%);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px #ff000058;
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #250c3b;
+}
+
+.divider span {
+  background: rgba(59, 59, 59, 0);
+  padding: 0 15px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.social-login {
+  margin-bottom: 25px;
+}
+
+.social-btn {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #34336b40;
+  border-radius: 10px;
+  background: #412c5b78;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.google-btn:hover {
+  border-color: #db4437;
+  color: #ffffff;
+}
+
+.facebook-btn:hover {
+  border-color: #4267B2;
+  color: #fbfbfb;
+}
+
+.signup-link {
+  text-align: center;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.signup-link a {
+  color: #bf00ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .login-box {
+      padding: 30px 20px;
+      margin: 10px;
+  }
+  
+  .login-header h2 {
+      font-size: 24px;
+  }
+  
+  .input-field input {
+      padding: 12px 12px 12px 40px;
+      font-size: 14px;
+  }
+  
+  .login-btn {
+      padding: 12px;
+      font-size: 14px;
+  }
+}
+
+/* Custom checkbox styling */
+.remember-me input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #00fe5566;
+}
+
+/* Loading animation for button */
+.login-btn:active {
+  transform: translateY(0);
+}
+
+/* Focus styles for accessibility */
+.social-btn:focus,
+.login-btn:focus,
+.input-field input:focus {
+  outline: 2px solid #1f39ad;
+  outline-offset: 2px;
+}
