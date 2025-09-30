@@ -4,17 +4,15 @@
   box-sizing: border-box;
 }
 
-body { .glow { 
+body { .glow {
   color: #ffffff;
   font-size: 2.5em;
   text-align: center;
   text-shadow: 0 0 5px #460f9a,
                0 0 10px #520784,
                0 0 20px #af6fcd,
-               0 0 40px #9314e1d5;
+               0 0 40px #cd2525d5;
   animation: flicker 1.5s infinite alternate;
-  animation: forwards;
- animation-direction: normal;
 }
 
 @keyframes flicker {
@@ -63,9 +61,9 @@ body {
   margin-bottom: 30px;
  
 }
-.login-header h1 {
+.login-header h2 {
   color: #ffffff;
-  font-size: 35px;
+  font-size: 28px;
   font-weight: 600;
   margin-bottom: 8px;
 
